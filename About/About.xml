@@ -5,7 +5,7 @@
   <packageId>Grimworld.DeadMen</packageId>
   <modIconPath IgnoreIfNoMatchingField="True">UI/Icons/Krieg_ModIcon</modIconPath>
   <supportedVersions>
-    <li>1.6</li>
+    <li>1.7</li>
   </supportedVersions>
 
   <modDependencies>

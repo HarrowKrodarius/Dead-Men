@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <!-- Krieger Helmet -->
+
+    <ThingDef ParentName="GW_HOI_HelmetMaskBase">
+        <defName>GW_HOI_DM_KriegGuardHelmet</defName>
+        <label>Death Korps guard helmet</label>
+        <description>A helmet of the Death Korps of Krieg. It fits perfectly with their gas masks, providing a seal against enemy chemical and biological agents. \n\nThe Kriegsmen are always on the offensive - either grinding the enemy down in prolonged trench warfare, or storming enemy defenses with inhuman discipline.</description>
+        <techLevel>Industrial</techLevel>
+        <graphicData>
+            <texPath>Apparel/Guard/DKoK_GuardHelmet</texPath>
+			<drawSize>(1,1)</drawSize>
+        </graphicData>
+		<uiIconScale>0.85</uiIconScale>
+        <costList>
+            <Cloth>10</Cloth>
+            <Steel>50</Steel>
+            <ComponentIndustrial>1</ComponentIndustrial>
+            <HP_Ceramite>5</HP_Ceramite>
+            <Chemfuel>5</Chemfuel>
+        </costList>
+        <statBases>
+            <MaxHitPoints>160</MaxHitPoints>
+            <WorkToMake>10000</WorkToMake>
+            <Mass>1.3</Mass>
+            <ArmorRating_Sharp>0.65</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0.45</ArmorRating_Blunt>
+            <ArmorRating_Heat>0.50</ArmorRating_Heat>
+            <Insulation_Cold>0.4</Insulation_Cold>
+			<Insulation_Heat>0.5</Insulation_Heat>
+            <EquipDelay>1.2</EquipDelay>
+            <MarketValue>400</MarketValue>
+        </statBases>
+        <equippedStatOffsets Inherit="False">
+			<ToxicEnvironmentResistance>0.9</ToxicEnvironmentResistance>
+		</equippedStatOffsets>
+        <recipeMaker>
+            <researchPrerequisite>GW_AM_DeathKorpsOfKrieg</researchPrerequisite>
+        </recipeMaker>
+        <apparel>
+            <wornGraphicPath>Apparel/Guard/Headgear/DKoK_GuardHelmet</wornGraphicPath>
+            <tags>
+                <li>40kDeathKorps</li>
+                <li>40kDeathKorpsHelmet</li>
+            </tags>
+        </apparel>
+    </ThingDef>
+
+    <!-- Krieger Helmet Grenadier -->
+
+    <ThingDef ParentName="GW_HOI_HelmetMaskBase">
+        <defName>GW_HOI_DM_KriegGrenadierHelmet</defName>
+        <label>Death Korps grenadier helmet</label>
+        <description>A slightly improved helmet meant for Death Korps Grenadiers. They look only slightly different compared to regular helmets - enough that a Kriegsman can distinguish the two quickly while the enemy cannot. \n\nThe soldiers of Krieg are rather socially-stunted, but they have found kinship in some of the other Guardsmen - particularly the Valhallan Ice Warriors and the Mordian Iron Guard. All three are storied regiments, possessed of a grim determination to succeed whatever the cost.</description>
+        <techLevel>Industrial</techLevel>
+        <graphicData>
+            <texPath>Apparel/Grenadier/DKoK_GrenadierHelmet</texPath>
+        </graphicData>
+		<uiIconScale>0.85</uiIconScale>
+        <costList>
+            <Cloth>10</Cloth>
+            <Steel>50</Steel>
+            <ComponentIndustrial>1</ComponentIndustrial>
+            <HP_Ceramite>10</HP_Ceramite>
+            <Chemfuel>10</Chemfuel>
+        </costList>
+        <statBases>
+            <MaxHitPoints>168</MaxHitPoints>
+            <WorkToMake>15000</WorkToMake>
+            <Mass>1.6</Mass>
+            <ArmorRating_Sharp>0.95</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0.34</ArmorRating_Blunt>
+            <ArmorRating_Heat>0.42</ArmorRating_Heat>
+            <Insulation_Cold>0.5</Insulation_Cold>
+			<Insulation_Heat>0.7</Insulation_Heat>
+            <EquipDelay>1.3</EquipDelay>
+            <MarketValue>600</MarketValue>
+        </statBases>
+
+        <equippedStatOffsets Inherit="False">
+			<MentalBreakThreshold>0.05</MentalBreakThreshold>
+            <ToxicEnvironmentResistance>0.8</ToxicEnvironmentResistance>
+		</equippedStatOffsets>
+        <recipeMaker>
+            <researchPrerequisite>GW_AM_DeathKorpsOfKrieg</researchPrerequisite>
+        </recipeMaker>
+        <apparel>
+            <wornGraphicPath>Apparel/Grenadier/Headgear/DKoK_GrenadierHelmet</wornGraphicPath>
+            <tags>
+                <li>40kDeathKorpsGrenadier</li>
+            </tags>
+        </apparel>
+    </ThingDef>
+
+        <!-- Krieger Engineer Helmet -->
+
+    <ThingDef ParentName="GW_HOI_HelmetMaskBase">
+        <defName>GW_HOI_DM_KriegEngineerHelmet</defName>
+        <label>Death Korps engineer helmet</label>
+        <description>An Engineer-issued reinforced helmet with gasmask. The type VI respirator is likewise a modification of the standar mask, utilising twin air-lines and a separate oxygen source allowing them to operate in any atmospheric conditions.</description>
+        <techLevel>Industrial</techLevel>
+        <graphicData>
+            <texPath>Apparel/Engineer/DKoK_EngineerHelmet</texPath>
+        </graphicData>
+		<uiIconScale>0.85</uiIconScale>
+        <costList>
+            <Cloth>10</Cloth>
+            <Steel>50</Steel>
+            <ComponentIndustrial>1</ComponentIndustrial>
+            <HP_Ceramite>7</HP_Ceramite>
+            <Chemfuel>5</Chemfuel>
+        </costList>
+        <statBases>
+            <MaxHitPoints>165</MaxHitPoints>
+            <WorkToMake>12000</WorkToMake>
+            <Mass>1.4</Mass>
+            <ArmorRating_Sharp>0.68</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0.30</ArmorRating_Blunt>
+            <ArmorRating_Heat>0.36</ArmorRating_Heat>
+            <Insulation_Cold>0.5</Insulation_Cold>
+			<Insulation_Heat>0.6</Insulation_Heat>
+            <EquipDelay>1.3</EquipDelay>
+            <MarketValue>500</MarketValue>
+        </statBases>
+        <recipeMaker>
+            <researchPrerequisite>GW_AM_DeathKorpsOfKrieg</researchPrerequisite>
+        </recipeMaker>
+        <equippedStatOffsets Inherit="False">
+            <ToxicEnvironmentResistance>0.8</ToxicEnvironmentResistance>
+		</equippedStatOffsets>
+        <apparel>
+            <wornGraphicPath>Apparel/Engineer/Headgear/DKoK_EngineerHelmet</wornGraphicPath>
+            <tags>
+                <li>40kDeathKorpsEngineer</li>
+            </tags>
+        </apparel>
+    </ThingDef>
+
+        <!-- Krieger Officer Helmet -->
+
+    <ThingDef ParentName="GW_HOI_HelmetMaskBase">
+        <defName>GW_HOI_DM_KriegOfficerHelmet</defName>
+        <label>Death Korps officer helmet</label>
+        <description>The helmet of a Death Korps officer. The aquila, made from polished bronze, sits proudly on the officer's head not as a symbol of prestige, but as a grim reminder that The God Emperor is always looking down upon them.</description>
+        <techLevel>Industrial</techLevel>
+		<uiIconScale>0.85</uiIconScale>
+        <graphicData>
+            <texPath>Apparel/Officer/DKoK_OfficerHelmet</texPath>
+        </graphicData>
+        <costList>
+            <Cloth>10</Cloth>
+            <Steel>65</Steel>
+            <ComponentIndustrial>1</ComponentIndustrial>
+            <HP_Ceramite>10</HP_Ceramite>
+            <Chemfuel>10</Chemfuel>
+        </costList>
+        <statBases>
+            <MaxHitPoints>170</MaxHitPoints>
+            <WorkToMake>20000</WorkToMake>
+            <Mass>1.5</Mass>
+            <ArmorRating_Sharp>0.68</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0.32</ArmorRating_Blunt>
+            <ArmorRating_Heat>0.38</ArmorRating_Heat>
+            <Insulation_Cold>0.8</Insulation_Cold>
+			<Insulation_Heat>0.9</Insulation_Heat>
+            <EquipDelay>1.3</EquipDelay>
+            <MarketValue>750</MarketValue>
+        </statBases>
+        <equippedStatOffsets>
+			<SocialImpact>0.20</SocialImpact>
+            <SlaveSuppressionOffset MayRequire="Ludeon.Rimworld.Ideology">0.1</SlaveSuppressionOffset>
+            <MentalBreakThreshold>0.05</MentalBreakThreshold>
+            <ToxicEnvironmentResistance>0.8</ToxicEnvironmentResistance>
+		</equippedStatOffsets>
+        <recipeMaker>
+            <researchPrerequisite>GW_AM_DeathKorpsOfKrieg</researchPrerequisite>
+        </recipeMaker>
+        <apparel>
+            <wornGraphicPath>Apparel/Officer/Headgear/DKoK_OfficerHelmet</wornGraphicPath>
+            <tags>
+                <li>40kKriegOfficerUniform</li>
+                <li>40kDeathKorpsOfficerHelmet</li>
+            </tags>
+        </apparel>
+    </ThingDef>
+
+    	<!-- Krieg Commissar Helmet -->
+  
+	<ThingDef ParentName="GW_HOI_HelmetMaskBase">
+		<defName>GW_HOI_DM_KriegCommissarHelmet</defName>
+		<label>Death Korps commissar helmet</label>
+		<description>Gilded in faux-gold, this mask denotes the rank of a commissar for the Death Korps of Krieg while providing less protection. The mask protects the wearer from biological and chemical toxins.</description>
+		<graphicData>
+			<texPath>Apparel/Commissar/DKoK_CommissarHelmet</texPath>
+		</graphicData>
+		<uiIconScale>1</uiIconScale>
+		<costList>
+			<Cloth>10</Cloth>
+            <Steel>60</Steel>
+            <ComponentIndustrial>1</ComponentIndustrial>
+            <HP_Ceramite>9</HP_Ceramite>
+            <Chemfuel>10</Chemfuel>
+		</costList>
+		<statBases>
+			<MaxHitPoints>165</MaxHitPoints>
+            <WorkToMake>17000</WorkToMake>
+            <Mass>1.4</Mass>
+            <ArmorRating_Sharp>0.64</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0.28</ArmorRating_Blunt>
+            <ArmorRating_Heat>0.36</ArmorRating_Heat>
+            <Insulation_Cold>0.5</Insulation_Cold>
+			<Insulation_Heat>0.6</Insulation_Heat>
+            <EquipDelay>2</EquipDelay>
+            <MarketValue>700</MarketValue>
+		</statBases>
+		<recipeMaker>
+			<researchPrerequisite>GW_AM_OfficersOfAM</researchPrerequisite>
+		</recipeMaker>
+		<equippedStatOffsets>
+			<SocialImpact>0.10</SocialImpact>
+            <ToxicEnvironmentResistance>0.75</ToxicEnvironmentResistance>
+            <SlaveSuppressionOffset MayRequire="Ludeon.Rimworld.Ideology">0.40</SlaveSuppressionOffset>
+            <MentalBreakThreshold>0.10</MentalBreakThreshold>
+		</equippedStatOffsets>
+		<apparel>
+			<wornGraphicPath>Apparel/Commissar/Headgear/DKoK_CommissarHelmet</wornGraphicPath>
+			<tags>
+				<li>40kCommissar</li>
+				<li>40kCommissarCap</li>
+			</tags>
+		</apparel>
+		
+		<modExtensions>
+			<!-- <li Class="VFECore.ApparelDrawPosExtension" MayRequire="oskarpotocki.vanillafactionsexpanded.core"> -->
+			<!-- <apparelDrawSettings> -->
+			<!-- <drawPosNorthOffset>(0, 0, 0)</drawPosNorthOffset> -->
+			<!-- <drawPosSouthOffset>(0, 0, 0)</drawPosSouthOffset> -->
+			<!-- <drawPosWestOffset>(0, 0, 0)</drawPosWestOffset> -->
+			<!-- <drawPosEastOffset>(0, 0, 0)</drawPosEastOffset> -->
+			<!-- </apparelDrawSettings> -->
+			<!-- <isUnifiedApparel>true</isUnifiedApparel> -->
+			<!-- <hideHead>false</hideHead> -->
+			<!-- </li> -->
+		</modExtensions>
+	</ThingDef>
+</Defs>

@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+        <!--Death Korps-->
+    <PawnKindDef ParentName="GW_HOI_RangedTier1">
+        <defName>GW_HOI_DM_DeathKorps_RangedTier1</defName>
+        <label>death korps conscript</label>
+        <apparelTags Inherit="False">
+            <li>40kDeathKorps</li>
+        </apparelTags>
+        <weaponTags Inherit="False">
+            <li>GW_HOI_DM_Lasgun</li>
+        </weaponTags>
+        <apparelRequired>
+            <li>GW_HOI_DM_KriegGuardHelmet</li>
+            <li>GW_HOI_DM_KriegUniform</li>
+            <li>GW_HOI_DM_KriegBelt</li>
+        </apparelRequired>
+    </PawnKindDef>
+
+    <PawnKindDef ParentName="GW_HOI_MeleeTier1">
+        <defName>GW_HOI_DM_DeathKorps_MeleeTier1</defName>
+        <label>death korps conscript</label>
+        <apparelTags Inherit="False">
+            <li>40kDeathKorps</li>
+        </apparelTags>
+        <weaponTags>
+            <li>GW_HOI_DM_Shovel</li>
+        </weaponTags>
+        <apparelRequired>
+            <li>GW_HOI_DM_KriegGuardHelmet</li>
+            <li>GW_HOI_DM_KriegUniform</li>
+        </apparelRequired>
+    </PawnKindDef>
+
+    <PawnKindDef ParentName="GW_HOI_RangedTier2">
+        <defName>GW_HOI_DM_DeathKorps_RangedTier2</defName>
+        <label>death korps trooper</label>
+        <apparelTags Inherit="False">
+            <li>40kDeathKorps</li>
+        </apparelTags>
+        <weaponTags Inherit="False">
+            <li>GW_HOI_DM_Lasgun</li>
+        </weaponTags>
+        <apparelRequired>
+            <li>GW_HOI_DM_KriegGuardHelmet</li>
+            <li>GW_HOI_DM_KriegUniform</li>
+            <li>GW_HOI_DM_KriegBelt</li>
+        </apparelRequired>
+    </PawnKindDef>
+
+    <PawnKindDef ParentName="GW_HOI_MeleeTier2">
+        <defName>GW_HOI_DM_DeathKorps_MeleeTier2</defName>
+        <label>death korps trooper</label>
+        <apparelTags Inherit="False">
+            <li>40kDeathKorps</li>
+        </apparelTags>
+        <weaponTags>
+            <li>GW_HOI_DM_Shovel</li>
+        </weaponTags>
+        <apparelRequired>
+            <li>GW_HOI_DM_KriegGuardHelmet</li>
+            <li>GW_HOI_DM_KriegUniform</li>
+        </apparelRequired>
+    </PawnKindDef>
+
+    <PawnKindDef ParentName="GW_HOI_RangedTier3">
+        <defName>GW_HOI_DM_DeathKorps_RangedTier3</defName>
+        <label>death korps sergeant</label>
+        <apparelTags Inherit="False">
+            <li>40kDeathKorps</li>
+        </apparelTags>
+        <weaponTags Inherit="False">
+            <li>GW_HOI_DM_Lasgun</li>
+            <li>GW_HOI_DM_AutoLasgun</li>
+        </weaponTags>
+        <apparelRequired>
+            <li>GW_HOI_DM_KriegGuardHelmet</li>
+            <li>GW_HOI_DM_KriegUniform</li>
+            <li>GW_HOI_DM_KriegBelt</li>
+        </apparelRequired>
+    </PawnKindDef>
+
+    <PawnKindDef ParentName="GW_HOI_MeleeTier3">
+        <defName>GW_HOI_DM_DeathKorps_MeleeTier3</defName>
+        <label>death korps sergeant</label>
+        <apparelTags Inherit="False">
+            <li>40kDeathKorps</li>
+        </apparelTags>
+        <weaponTags>
+            <li>GW_HOI_DM_Shovel</li>
+        </weaponTags>
+        <apparelRequired>
+            <li>GW_HOI_DM_KriegGuardHelmet</li>
+            <li>GW_HOI_DM_KriegUniform</li>
+            <li>GW_HOI_DM_KriegBelt</li>
+        </apparelRequired>
+    </PawnKindDef>
+
+    <PawnKindDef ParentName="GW_HOI_RangedTier3">
+        <defName>GW_HOI_DM_DeathKorps_Grenadier</defName>
+        <label>death korps grenadier</label>
+        <combatPower>160</combatPower>
+        <apparelMoney>4500~5000</apparelMoney>
+        <apparelTags Inherit="False">
+            <li>40kDeathKorps</li>
+            <li>40kDeathKorpsGrenadier</li>
+        </apparelTags>
+        <apparelRequired>
+            <li>GW_HOI_DM_KriegGrenadierArmor</li>
+            <li>GW_HOI_DM_KriegGrenadierHelmet</li>
+            <li>GW_HOI_DM_KriegUniform</li>
+            <li>GW_HOI_DM_KriegBelt</li>
+        </apparelRequired>
+        <techHediffsChance>0.3</techHediffsChance>
+        <weaponTags Inherit="False">
+            <li>40kImperialGrenade</li>
+            <li>GW_HOI_DM_GrenadeLauncher</li>
+            <li>GW_HOI_DM_Hellgun</li>
+        </weaponTags>
+    </PawnKindDef>
+
+    <PawnKindDef ParentName="GW_HOI_RangedTier3">
+        <defName>GW_HOI_DM_DeathKorps_Engineer</defName>
+        <label>death korps engineer</label>
+        <combatPower>150</combatPower>
+        <apparelMoney>4500~5000</apparelMoney>
+        <apparelTags Inherit="False">
+            <li>40kDeathKorpsEngineer</li>
+        </apparelTags>
+        <weaponTags Inherit="False">
+            <li>GW_HOI_DM_Lasgun</li>
+            <li>GW_HOI_DM_KriegShotgun</li>
+            <li>40kImperialGrenade</li>
+        </weaponTags>
+        <apparelRequired>
+            <li>GW_HOI_DM_KriegEngineerMiddle</li>
+            <li>GW_HOI_DM_KriegEngineerHelmet</li>
+            <li>GW_HOI_DM_KriegUniform</li>
+            <li>GW_HOI_DM_KriegEngineerPack</li>
+        </apparelRequired>
+        <techHediffsChance>0.3</techHediffsChance>
+        <modExtensions Inherit = "False">
+            <li Class="CombatExtended.LoadoutPropertiesExtension" MayRequire="ceteam.combatextended">
+			    <primaryMagazineCount>
+				    <min>3</min>
+				    <max>5</max>
+			    </primaryMagazineCount>
+				<sidearms>
+					<li>
+						<generateChance>0.9</generateChance>
+						<sidearmMoney>
+							<min>750</min>
+							<max>2000</max>
+						</sidearmMoney>
+						<weaponTags>
+							<li>GW_HOI_DM_Shovel</li>
+						</weaponTags>
+					</li>
+				</sidearms>
+		    </li>
+        </modExtensions>
+    </PawnKindDef>
+
+    <PawnKindDef ParentName="GW_HOI_Officer">
+        <defName>GW_HOI_DM_KriegOfficer</defName>
+        <label>death korps officer</label>
+        <apparelTags Inherit="False">
+            <li>40kKriegOfficerUniform</li>
+        </apparelTags>
+        <factionLeader>true</factionLeader>
+        <apparelRequired>
+            <li>GW_HOI_DM_KriegOfficerOuter</li>
+            <li>GW_HOI_DM_KriegOfficerArmor</li>
+            <li>GW_HOI_DM_KriegOfficerHelmet</li>
+            <li>GW_HOI_DM_KriegOfficerUniform</li>
+        </apparelRequired>
+    </PawnKindDef>
+
+    <PawnKindDef ParentName="GW_HOI_Commissar">
+        <defName>GW_HOI_DM_Commissar</defName>
+        <label>death korps commissar</label>
+        <apparelTags Inherit="False">
+            <li>40kCommissar</li>
+            <li>40kCommissarOnSkin</li>
+        </apparelTags>
+        <apparelRequired>
+            <li>GW_HOI_DM_KriegCommissarOuter</li>
+            <li>GW_HOI_DM_KriegCommissarHelmet</li>
+            <li>GW_HOI_DM_CommissarUniform</li>
+        </apparelRequired>
+    </PawnKindDef>
+</Defs>

@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+        <!-- Combat Webbing -->
+
+    <ThingDef ParentName="ApparelMakeableBase">
+        <defName>GW_HOI_DM_KriegBelt</defName>
+        <label>Death Korps webbing</label>
+        <description>The webbing of a Death Korps of Krieg Guardsman. It provides space to carry more equipment, such as lasgun power packs and grenades. \n\nA true Kriegsman bears his load without complaint. A grim and deadpan joke, perhaps, but never complaint. He is a soldier through and through, at home in a muddy trench.</description>
+        <recipeMaker>
+            <researchPrerequisite>GW_AM_DeathKorpsOfKrieg</researchPrerequisite>
+            <recipeUsers Inherit="false">
+                <li>GW_AM_MilitarumArmorBench</li>
+            </recipeUsers>
+        </recipeMaker>
+        <graphicData>
+            <texPath>Apparel/Guard/DKoK_GuardBelt</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>CutoutComplex</shaderType>
+            <drawSize>1.0</drawSize>
+        </graphicData>
+        <costStuffCount>50</costStuffCount>
+        <stuffCategories>
+            <li>Leathery</li>
+            <li>Fabric</li>
+        </stuffCategories>
+        <costList>
+            <Steel>15</Steel>
+        </costList>
+        <thingCategories>
+            <li>ApparelUtility</li>
+        </thingCategories>
+        <tradeTags>
+            <li>HPUtility</li>
+            <li>GW_AM_Utility</li>
+        </tradeTags>
+        <statBases>
+            <MaxHitPoints>140</MaxHitPoints>
+            <WorkToMake>10000</WorkToMake>
+            <Mass>3.2</Mass> 
+            <MarketValue>500</MarketValue>
+            <EquipDelay>1.5</EquipDelay>
+            <VEF_RangedCooldownFactor>0.9</VEF_RangedCooldownFactor>
+			<ArmorRating_Sharp>0.15</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0.1</ArmorRating_Blunt>
+            <ArmorRating_Heat>0.11</ArmorRating_Heat>
+            <Insulation_Cold>0.1</Insulation_Cold>
+			<Insulation_Heat>0.1</Insulation_Heat>
+        </statBases>
+        <equippedStatOffsets>
+            <CarryingCapacity>5</CarryingCapacity>
+            <CarryBulk MayRequire="CETeam.CombatExtended">7</CarryBulk>
+            <PainShockThreshold>0.05</PainShockThreshold>
+        </equippedStatOffsets>
+        <apparel>
+            <useWornGraphicMask>true</useWornGraphicMask>
+            <bodyPartGroups>
+                <li>Waist</li>
+                <li>Shoulders</li>				
+            </bodyPartGroups>
+            <wornGraphicPath>Apparel/Guard/Belt/DKoK_GuardBelt</wornGraphicPath>
+            <wornGraphicData/>
+            <layers>
+                <li>Belt</li>
+            </layers>
+            <tags>
+                <li>40kDeathKorps</li>
+                <li>40kDeathKorpsWebbing</li>
+            </tags>
+            <defaultOutfitTags>
+                <li>Soldier</li>
+            </defaultOutfitTags>
+            <canBeGeneratedToSatisfyWarmth>false</canBeGeneratedToSatisfyWarmth>
+        </apparel>
+        <colorGenerator Class="ColorGenerator_Options">
+            <options>
+                <li>
+                    <weight>10</weight>
+                    <min>(97, 113, 51)</min>
+                    <max>(85, 100, 45)</max>
+                </li>
+            </options>
+        </colorGenerator>
+    </ThingDef>  	
+
+    <ThingDef ParentName="ApparelMakeableBase">
+		<defName>GW_HOI_DM_KriegEngineerPack</defName>
+		<label>Krieg engineer webbing</label>
+        <description>A combat engineer’s pack, containing construction tools. It allows the wearer to build and repair objects faster. \n\nEvery soldier of the Death Korps of Krieg knows how to dig a good trench, but for stronger defenses, the Death Korps Engineers are ready and willing. They can quickly set up fighting positions of surprising strength, helping the Kriegsmen limit their casualties while maximizing the attrition of enemy forces.</description>
+		<graphicData>
+			<texPath>Apparel/Engineer/DKoK_EngineerBackpack</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>CutoutComplex</shaderType>
+            <drawSize>1.0</drawSize>
+		</graphicData>
+		<recipeMaker>
+			<researchPrerequisite>GW_AM_DeathKorpsOfKrieg</researchPrerequisite>
+		</recipeMaker>
+        <stuffCategories>
+            <li>Leathery</li>
+            <li>Fabric</li>
+        </stuffCategories>
+        <costStuffCount>65</costStuffCount>
+		<statBases>
+			<MaxHitPoints>145</MaxHitPoints>
+            <WorkToMake>11000</WorkToMake>
+            <Mass>1.2</Mass>
+            <EquipDelay>2</EquipDelay>
+            <MarketValue>220</MarketValue>
+		</statBases>
+		<thingCategories>
+            <li>ApparelUtility</li>
+        </thingCategories>
+        <tradeTags>
+            <li>HPUtility</li>
+            <li>GW_AM_Utility</li>
+        </tradeTags>
+		 <equippedStatOffsets>
+            <CarryingCapacity>20</CarryingCapacity>
+            <FixBrokenDownBuildingSuccessChance>0.1</FixBrokenDownBuildingSuccessChance>
+			<ConstructionSpeed>0.1</ConstructionSpeed>
+			<ConstructSuccessChance>0.1</ConstructSuccessChance>
+			<SmoothingSpeed>0.1</SmoothingSpeed>
+            <PlantWorkSpeed>0.1</PlantWorkSpeed>
+            <MiningSpeed>0.1</MiningSpeed>
+            <CarryBulk MayRequire="CETeam.CombatExtended">15</CarryBulk>
+        </equippedStatOffsets>
+		<costList>
+			<ComponentIndustrial>1</ComponentIndustrial>
+            <Steel>10</Steel>
+		</costList>
+		<apparel>
+        <useWornGraphicMask>true</useWornGraphicMask>
+            <bodyPartGroups>
+                <li>Waist</li>
+            </bodyPartGroups>
+			<wornGraphicPath>Apparel/Engineer/Backpack/DKoK_EngineerBackpack</wornGraphicPath>
+            <wornGraphicData/>
+			<tags>
+				<li>40kDeathKorpsEngineer</li>
+			</tags>
+            <layers>
+                <li>Belt</li>
+                <li>Backpack</li>
+            </layers>
+		</apparel>
+	</ThingDef>
+
+</Defs>

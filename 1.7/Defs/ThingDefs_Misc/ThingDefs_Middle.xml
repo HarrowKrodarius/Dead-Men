@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<!-- Commissar Plate -->
+
+	<ThingDef ParentName="GW_HOI_MiddleBase">
+        <defName>GW_HOI_DM_KriegEngineerMiddle</defName>
+        <label>Death Korps engineer armor</label>
+        <description>A heavy carapace vest designed to withstand greater frontal punishment, standard issue for the Death Korps of Krieg’s Engineers. Often operating within tunnel networks, their armor reflects this role, providing additional protection to help ensure the completion of their tasks.</description>
+        <graphicData>
+            <texPath>Apparel/Engineer/DKoK_EngineerMiddle</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <recipeMaker>
+            <researchPrerequisite>GW_AM_DeathKorpsOfKrieg</researchPrerequisite>
+            <skillRequirements>
+                <Crafting>6</Crafting>
+            </skillRequirements>
+        </recipeMaker>
+        <costList>
+            <Steel>65</Steel>
+            <ComponentIndustrial>1</ComponentIndustrial>
+            <HP_Ceramite>15</HP_Ceramite>
+        </costList>
+        <statBases>
+            <WorkToMake>12000</WorkToMake>
+            <MaxHitPoints>200</MaxHitPoints>
+            <Mass>3.7</Mass>
+            <ArmorRating_Sharp>0.83</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0.45</ArmorRating_Blunt>
+            <ArmorRating_Heat>0.50</ArmorRating_Heat>
+            <Insulation_Cold>0.4</Insulation_Cold>
+			<Insulation_Heat>0.5</Insulation_Heat>
+            <EquipDelay>3</EquipDelay>
+            <MarketValue>700</MarketValue>
+        </statBases>
+        <equippedStatOffsets>
+            <MoveSpeed>-0.1</MoveSpeed>
+        </equippedStatOffsets>
+        <apparel>
+            <wornGraphicPath>Apparel/Engineer/Middle/DKoK_EngineerMiddle</wornGraphicPath>
+            <tags>
+                <li>40kDeathKorpsArmor</li>
+                <li>40kDeathKorpsEngineer</li>
+            </tags>
+			<bodyPartGroups>
+                <li>Torso</li>
+                <li>Shoulders</li>
+            </bodyPartGroups>
+        </apparel>
+    </ThingDef>
+
+    <ThingDef ParentName="GW_HOI_ArmorBase">
+        <defName>GW_HOI_DM_KriegGrenadierArmor</defName>
+        <label>Death Korps grenadier armor</label>
+        <description>A vest of black Flak Armor. This particular model is worn by the elite Death Korps Grenadiers, but performance is roughly the same as standard Flak Armor. \n\nThe Grenadiers are generally formed from the survivors of units that suffer massive battle casualties, such that it would be better to form a new unit instead of reconstituting the old. While it is an honor (and an obligation, if asked) to become one, the Grenadiers are sometimes said to be soldiers who have “lived too long” - they must now either earn a promotion to a commanding rank or die as martyrs in battle.</description>
+        <techLevel>Industrial</techLevel>
+        <recipeMaker>
+            <researchPrerequisite>GW_AM_DeathKorpsOfKrieg</researchPrerequisite>
+            <skillRequirements>
+                <Crafting>6</Crafting>
+            </skillRequirements>
+        </recipeMaker>
+        <costList>
+            <Steel>70</Steel>
+            <ComponentIndustrial>1</ComponentIndustrial>
+            <HP_Ceramite>20</HP_Ceramite>
+        </costList>
+        <graphicData>
+            <texPath>Apparel/Grenadier/DKoK_GrenadierMiddle</texPath>
+        </graphicData>
+        <statBases>
+            <WorkToMake>15000</WorkToMake>
+            <MaxHitPoints>350</MaxHitPoints>
+            <Mass>5</Mass>
+            <ArmorRating_Sharp>0.89</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0.5</ArmorRating_Blunt>
+            <ArmorRating_Heat>0.56</ArmorRating_Heat>
+            <Insulation_Cold>0.6</Insulation_Cold>
+			<Insulation_Heat>0.8</Insulation_Heat>
+            <EquipDelay>3</EquipDelay>
+            <MarketValue>850</MarketValue>
+        </statBases>
+        <equippedStatOffsets>
+            <MoveSpeed>-0.3</MoveSpeed>
+            <PainShockThreshold>0.05</PainShockThreshold>
+        </equippedStatOffsets>	
+        <apparel>
+            <wornGraphicPath>Apparel/Grenadier/Middle/DKoK_GrenadierMiddle</wornGraphicPath>
+            <tags>
+                <li>40kDeathKorpsArmor</li>
+                <li>40kDeathKorpsGrenadier</li>
+            </tags>
+            <bodyPartGroups>
+                <li>Torso</li>
+                <li>Neck</li>
+            </bodyPartGroups>
+        </apparel>
+    </ThingDef>
+
+     <ThingDef ParentName="GW_HOI_ArmorBase">
+        <defName>GW_HOI_DM_KriegOfficerArmor</defName>
+        <label>Death Korps officer cuirass</label>
+        <description>A reinforced cuiras bearing the simple marks of Krieg command. The Death Korps of Krieg offer no medals, as acts of bravery and sacrifice are to be expected of every soldier. Such ostentation would also be a waste of metal which could be put to better use in killing The God-Emperor's foes.</description>
+        <techLevel>Industrial</techLevel>
+        <recipeMaker>
+            <researchPrerequisite>GW_AM_DeathKorpsOfKrieg</researchPrerequisite>
+            <skillRequirements>
+                <Crafting>6</Crafting>
+            </skillRequirements>
+        </recipeMaker>
+        <costList>
+            <Steel>80</Steel>
+            <HP_Ceramite>15</HP_Ceramite>
+        </costList>
+        <graphicData>
+            <texPath>Apparel/Officer/DKoK_OfficerMiddle</texPath>
+        </graphicData>
+        <statBases>
+            <WorkToMake>18000</WorkToMake>
+            <MaxHitPoints>280</MaxHitPoints>
+            <Mass>4.5</Mass>
+            <ArmorRating_Sharp>0.80</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0.45</ArmorRating_Blunt>
+            <ArmorRating_Heat>0.38</ArmorRating_Heat>
+            <Insulation_Cold>0.8</Insulation_Cold>
+			<Insulation_Heat>0.9</Insulation_Heat>
+            <EquipDelay>3</EquipDelay>
+            <MarketValue>900</MarketValue>
+        </statBases>
+        <equippedStatOffsets>
+            <MentalBreakThreshold>0.05</MentalBreakThreshold>
+        </equippedStatOffsets>	
+        <apparel>
+            <wornGraphicPath>Apparel/Officer/Middle/DKoK_OfficerMiddle</wornGraphicPath>
+            <tags>
+                <li>40kDeathKorpsArmor</li>
+                <li>40kKriegOfficerUniform</li>
+            </tags>
+            <bodyPartGroups>
+                <li>Torso</li>
+                <li>Neck</li>
+                <li>Shoulders</li>
+            </bodyPartGroups>
+        </apparel>
+    </ThingDef>
+	
+</Defs>
