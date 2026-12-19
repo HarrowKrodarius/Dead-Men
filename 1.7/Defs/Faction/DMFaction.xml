@@ -38,8 +38,6 @@
         <xenotypeSet>
             <xenotypeChances>
                 <Baseliner MayRequire="Ludeon.RimWorld.Biotech">0.86</Baseliner>
-                <BEWH_Ratling MayRequire="Phonicmas.40kAbhumans">0.07</BEWH_Ratling>
-                <BEWH_Ogryn MayRequire="Phonicmas.40kAbhumans">0.07</BEWH_Ogryn>
             </xenotypeChances>
         </xenotypeSet>
         <maxPawnCostPerTotalPointsCurve>
@@ -88,9 +86,6 @@
                     <GW_HOI_DM_DeathKorps_RangedTier3>1</GW_HOI_DM_DeathKorps_RangedTier3>
                     <GW_HOI_DM_DeathKorps_MeleeTier3>1</GW_HOI_DM_DeathKorps_MeleeTier3>
                     <GW_HOI_DM_DeathKorps_Grenadier>2</GW_HOI_DM_DeathKorps_Grenadier>
-                    <GW_OgrynEnforcer MayRequire="Phonicmas.40kAbhumans">1</GW_OgrynEnforcer>
-                    <GW_OgrynGunner MayRequire="Phonicmas.40kAbhumans">1</GW_OgrynGunner>
-                    <GW_RatlingSniper MayRequire="Phonicmas.40kAbhumans">2</GW_RatlingSniper>
                 </guards>
             </li>
             <li>
@@ -99,9 +94,6 @@
                     <GW_HOI_DM_DeathKorps_MeleeTier1>3</GW_HOI_DM_DeathKorps_MeleeTier1>
                     <GW_HOI_DM_DeathKorps_MeleeTier2>3</GW_HOI_DM_DeathKorps_MeleeTier2>
                     <GW_HOI_DM_KriegOfficer>1</GW_HOI_DM_KriegOfficer>
-                    <GW_OgrynEnforcer MayRequire="Phonicmas.40kAbhumans">2</GW_OgrynEnforcer>
-                    <GW_OgrynGunner MayRequire="Phonicmas.40kAbhumans">2</GW_OgrynGunner>
-                    <GW_RatlingSniper MayRequire="Phonicmas.40kAbhumans">4</GW_RatlingSniper>
                 </options>
             </li>
             <li>
@@ -116,9 +108,6 @@
                     <GW_HOI_DM_DeathKorps_Grenadier>3</GW_HOI_DM_DeathKorps_Grenadier>
                     <GW_HOI_DM_KriegOfficer>2</GW_HOI_DM_KriegOfficer>
                     <GW_HOI_DM_Commissar>1</GW_HOI_DM_Commissar>
-                    <GW_OgrynEnforcer MayRequire="Phonicmas.40kAbhumans">2</GW_OgrynEnforcer>
-                    <GW_OgrynGunner MayRequire="Phonicmas.40kAbhumans">2</GW_OgrynGunner>
-                    <GW_RatlingSniper MayRequire="Phonicmas.40kAbhumans">4</GW_RatlingSniper>
                 </options>
             </li>
         </pawnGroupMakers>
