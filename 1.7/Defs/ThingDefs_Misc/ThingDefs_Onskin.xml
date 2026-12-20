@@ -4,6 +4,9 @@
 
     <ThingDef ParentName="GW_HOI_OnSkinBase">
         <defName>GW_HOI_DM_KriegUniform</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Other</li>
+        </thingCategories>
         <label>Death Korps uniform</label>
 	<description>Standard dark gray fatigues of the Death Korps of Krieg. It is impregnated with chemicals to protect against biological and chemical warfare, which also gives the uniform a strong, unpleasant smell. \n\nThe rulers of Krieg once attempted to break away from the Imperium, only to be defeated by a global nuclear bombardment and a 500-year civil war to reclaim the planet. Ever since then, the Death Korps of Krieg has felt that they needed to atone for their sin of rebellion, throwing themselves into battle without heed of casualties.</description>
         <recipeMaker>
@@ -38,6 +41,9 @@
 
     <ThingDef ParentName="GW_HOI_OnSkinBase">
         <defName>GW_HOI_DM_KriegOfficerUniform</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Other</li>
+        </thingCategories>
         <label>Death Korps officer greatcoat</label>
 	<description>A greatcoat worn by Officers of the Death Korps of Krieg. The blighted world of Krieg has no aristocracy, meaning officers are selected from the rank-and-file who have survived numerous campaigns. These battle-hardened veterans have been so thoroughly stripped of their humanity that they will often refer to themselves with numbers rather than names.</description>
         <recipeMaker>
@@ -77,6 +83,9 @@
 
     <ThingDef ParentName="GW_HOI_OnSkinBase">
         <defName>GW_HOI_DM_CommissarUniform</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Other</li>
+        </thingCategories>
         <label>Krieg commissar uniform</label>
 	<description>A distinctive uniform made for an Imperial Commissar of the Astra Militarum. \n\nCommissars are political officers, ensuring the loyalty of their Guardsmen to the Imperium. As well as providing oratory and in-battle inspiration, they also have absolute authority to punish heresy, cowardice, and gross incompetence - all the way to summary execution, and all the way up to the Regimental Commander they were assigned to.</description>
        <recipeMaker>

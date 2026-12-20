@@ -4,6 +4,9 @@
 
     <ThingDef ParentName="GW_HOI_HelmetMaskBase">
         <defName>GW_HOI_DM_KriegGuardHelmet</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Headgear</li>
+        </thingCategories>
         <label>Death Korps guard helmet</label>
         <description>A helmet of the Death Korps of Krieg. It fits perfectly with their gas masks, providing a seal against enemy chemical and biological agents. \n\nThe Kriegsmen are always on the offensive - either grinding the enemy down in prolonged trench warfare, or storming enemy defenses with inhuman discipline.</description>
         <techLevel>Industrial</techLevel>
@@ -50,6 +53,9 @@
 
     <ThingDef ParentName="GW_HOI_HelmetMaskBase">
         <defName>GW_HOI_DM_KriegGrenadierHelmet</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Headgear</li>
+        </thingCategories>
         <label>Death Korps grenadier helmet</label>
         <description>A slightly improved helmet meant for Death Korps Grenadiers. They look only slightly different compared to regular helmets - enough that a Kriegsman can distinguish the two quickly while the enemy cannot. \n\nThe soldiers of Krieg are rather socially-stunted, but they have found kinship in some of the other Guardsmen - particularly the Valhallan Ice Warriors and the Mordian Iron Guard. All three are storied regiments, possessed of a grim determination to succeed whatever the cost.</description>
         <techLevel>Industrial</techLevel>
@@ -96,6 +102,9 @@
 
     <ThingDef ParentName="GW_HOI_HelmetMaskBase">
         <defName>GW_HOI_DM_KriegEngineerHelmet</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Headgear</li>
+        </thingCategories>
         <label>Death Korps engineer helmet</label>
         <description>An Engineer-issued reinforced helmet with gasmask. The type VI respirator is likewise a modification of the standar mask, utilising twin air-lines and a separate oxygen source allowing them to operate in any atmospheric conditions.</description>
         <techLevel>Industrial</techLevel>
@@ -140,6 +149,9 @@
 
     <ThingDef ParentName="GW_HOI_HelmetMaskBase">
         <defName>GW_HOI_DM_KriegOfficerHelmet</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Headgear</li>
+        </thingCategories>
         <label>Death Korps officer helmet</label>
         <description>The helmet of a Death Korps officer. The aquila, made from polished bronze, sits proudly on the officer's head not as a symbol of prestige, but as a grim reminder that The God Emperor is always looking down upon them.</description>
         <techLevel>Industrial</techLevel>
@@ -188,6 +200,9 @@
   
 	<ThingDef ParentName="GW_HOI_HelmetMaskBase">
 		<defName>GW_HOI_DM_KriegCommissarHelmet</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_AstraMilitarum_Headgear</li>
+		</thingCategories>
 		<label>Death Korps commissar helmet</label>
 		<description>Gilded in faux-gold, this mask denotes the rank of a commissar for the Death Korps of Krieg while providing less protection. The mask protects the wearer from biological and chemical toxins.</description>
 		<graphicData>

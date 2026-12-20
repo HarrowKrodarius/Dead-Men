@@ -16,8 +16,8 @@
             <li>Fabric</li>
             <li>Leathery</li>
         </stuffCategories>
-        <thingCategories>
-            <li>ApparelMisc</li>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Armour</li>
         </thingCategories>
         <statBases>
             <MaxHitPoints>190</MaxHitPoints>
@@ -62,8 +62,8 @@
             <li>Fabric</li>
             <li>Leathery</li>
         </stuffCategories>
-        <thingCategories>
-            <li>ApparelMisc</li>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Armour</li>
         </thingCategories>
         <statBases>
             <MaxHitPoints>200</MaxHitPoints>
