@@ -27,7 +27,7 @@
             <Steel>15</Steel>
         </costList>
         <thingCategories Inherit="False">
-            <li>GW_Apparel_AstraMilitarum_Krieg</li>
+            <li>GW_Apparel_AstraMilitarum_Krieg_Guardsmen</li>
         </thingCategories>
         <tradeTags>
             <li>HPUtility</li>
@@ -108,7 +108,7 @@
             <MarketValue>220</MarketValue>
 		</statBases>
 		<thingCategories Inherit="False">
-			<li>GW_Apparel_AstraMilitarum_Krieg</li>
+			<li>GW_Apparel_AstraMilitarum_Krieg_Engineers</li>
 		</thingCategories>
         <tradeTags>
             <li>HPUtility</li>
