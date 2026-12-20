@@ -201,7 +201,7 @@
 	<ThingDef ParentName="GW_HOI_HelmetMaskBase">
 		<defName>GW_HOI_DM_KriegCommissarHelmet</defName>
 		<thingCategories Inherit="False">
-			<li>GW_Apparel_AstraMilitarum_Krieg</li>
+			<li>GW_Apparel_AstraMilitarum_Commissariat</li>
 		</thingCategories>
 		<label>Death Korps commissar helmet</label>
 		<description>Gilded in faux-gold, this mask denotes the rank of a commissar for the Death Korps of Krieg while providing less protection. The mask protects the wearer from biological and chemical toxins.</description>

@@ -84,7 +84,7 @@
     <ThingDef ParentName="GW_HOI_OnSkinBase">
         <defName>GW_HOI_DM_CommissarUniform</defName>
         <thingCategories Inherit="False">
-            <li>GW_Apparel_AstraMilitarum_Krieg</li>
+            <li>GW_Apparel_AstraMilitarum_Commissariat</li>
         </thingCategories>
         <label>Krieg commissar uniform</label>
 	<description>A distinctive uniform made for an Imperial Commissar of the Astra Militarum. \n\nCommissars are political officers, ensuring the loyalty of their Guardsmen to the Imperium. As well as providing oratory and in-battle inspiration, they also have absolute authority to punish heresy, cowardice, and gross incompetence - all the way to summary execution, and all the way up to the Regimental Commander they were assigned to.</description>
