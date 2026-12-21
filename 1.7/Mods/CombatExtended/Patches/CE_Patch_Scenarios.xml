@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Combat Extended: starting ammunition for The Last Line scenario (GrimWorld Unofficial, GW-057).
+
+	The Last Line starts with a Lucius lasgun, which under Combat Extended fires lasgun power packs.
+	Combat Extended's Dead Men patch folder adds ammo to Hammer of the Imperium's scenarios instead and
+	never to this one, so the colony started without ammo. This adds 160 power packs (10 magazines of 16),
+	only when the scenario has none yet.
+
+	Loaded only with Combat Extended active (loadFolders: IfModActive CETeam.CombatExtended).
+-->
+<Patch>
+
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ScenarioDef[defName="HOI_DM_TheLastLine"]/scenario/parts/li[thingDef="Ammo_LasgunPowerPack"]</xpath>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ScenarioDef[defName="HOI_DM_TheLastLine"]/scenario/parts</xpath>
+			<value>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>Ammo_LasgunPowerPack</thingDef>
+					<count>160</count>
+				</li>
+			</value>
+		</nomatch>
+	</Operation>
+
+</Patch>
