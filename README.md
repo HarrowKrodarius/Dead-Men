@@ -55,7 +55,7 @@ introduce new gameplay balance changes.
 | Repository organization | Complete |
 | Technical migration validation | Passed within documented scope |
 | Development integration | Technical validation and remote staging integration complete; release permissions remain under maintainer responsibility |
-| Workshop release | Pending collection release readiness |
+| Workshop release | In preparation (Phase 02) |
 
 Historical RimWorld 1.6 files remain preserved but are not
 actively maintained or newly validated.
@@ -105,14 +105,10 @@ Back up existing saves before changing installed mod versions.
 
 ### Steam Workshop
 
-The original Workshop publication identifier has been removed
-from the continuation's active metadata.
-
-No new continuation Workshop publication is announced here.
-
-The initial collection-wide release belongs to Phase 02 and
-remains subject to collection acceptance and applicable
-redistribution permissions.
+The first Workshop release of the collection is in preparation
+(Phase 02). Until it is announced here, there is no Workshop
+version of this continuation. See [CHANGELOG.md](CHANGELOG.md)
+for what is in version 1.0.0.
 
 ## RimWorld 1.7 Migration
 
@@ -163,6 +159,7 @@ and definition identifiers remain unchanged.
     |   `-- Textures/
     |-- loadFolders.xml
     |-- BUILDING.md
+    |-- CHANGELOG.md
     |-- LICENSE
     |-- NOTICE.md
     |-- README.md
@@ -218,21 +215,13 @@ and scenarios.
 
 ## Known Limitations
 
-The following areas remain outside the completed migration scope:
+- Saves made with the original 1.6 versions should load. Keep a backup before you switch.
+- In The Last Line, the colonists wear the scenario gear but carry their own weapons. The
+  scenario weapons arrive as separate items.
+- Most gameplay testing was done with Combat Extended. Without it, the module was only
+  started and spot-checked.
 
-- Gameplay without Combat Extended.
-- Under Combat Extended, The Last Line starts without lasgun
-  ammunition: Combat Extended's own Dead Men patch adds the
-  ammunition to Hammer of the Imperium's scenarios instead
-  (tracked for a later compatibility task).
-- In The Last Line, the colonists arrive wearing the scenario
-  gear but carry weapons from their pawn kind; the scenario
-  weapons arrive as separate items.
-- Unused original textures are preserved but not loaded by any
-  definition.
-- Broader third-party mod compatibility.
-- Historical save compatibility outside the tested colony.
-- Final collection-wide redistribution and release review.
+Report problems on the [issue page](https://github.com/HarrowKrodarius/Dead-Men/issues).
 
 ## Development
 
