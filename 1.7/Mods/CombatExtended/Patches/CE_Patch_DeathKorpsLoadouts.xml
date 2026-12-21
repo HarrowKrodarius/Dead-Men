@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Combat Extended: spare ammunition for the Krieg officer (GrimWorld Unofficial, GW-057).
+
+	GW_HOI_DM_KriegOfficer inherits Hammer of the Imperium's CombatExtended.LoadoutPropertiesExtension
+	(spare magazines) but, unlike the other Death Korps kinds, wears no belt or pack that adds bulk under
+	Combat Extended, so the magazines may not fit. The officer now also wears Hammer's small backpack
+	(+15 CarryBulk under CE). The other Death Korps kinds keep their belt or engineer pack.
+
+	Loaded only with Combat Extended active (loadFolders: IfModActive CETeam.CombatExtended).
+	The addition is skipped when the backpack is already required.
+-->
+<Patch>
+
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/PawnKindDef[defName="GW_HOI_DM_KriegOfficer"]/apparelRequired/li[text()="GW_HOI_SmallBackpack"]</xpath>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/PawnKindDef[defName="GW_HOI_DM_KriegOfficer"]/apparelRequired</xpath>
+			<value>
+				<li>GW_HOI_SmallBackpack</li>
+			</value>
+		</nomatch>
+	</Operation>
+
+</Patch>
