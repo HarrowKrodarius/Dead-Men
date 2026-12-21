@@ -140,24 +140,6 @@
         </apparelRequired>
         <techHediffsChance>0.3</techHediffsChance>
         <modExtensions Inherit = "False">
-            <li Class="CombatExtended.LoadoutPropertiesExtension" MayRequire="ceteam.combatextended">
-			    <primaryMagazineCount>
-				    <min>3</min>
-				    <max>5</max>
-			    </primaryMagazineCount>
-				<sidearms>
-					<li>
-						<generateChance>0.9</generateChance>
-						<sidearmMoney>
-							<min>750</min>
-							<max>2000</max>
-						</sidearmMoney>
-						<weaponTags>
-							<li>GW_HOI_DM_Shovel</li>
-						</weaponTags>
-					</li>
-				</sidearms>
-		    </li>
         </modExtensions>
     </PawnKindDef>
 

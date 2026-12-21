@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+	<!-- GW-057 Step 02.4: Combat Extended values moved out of 1.7/Defs/Faction/DMPawnKinds.xml
+	     (they were written inline with MayRequire). Same values; loads only with CE. -->
+
+	<!-- GW_HOI_DM_DeathKorps_Engineer -->
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/PawnKindDef[defName="GW_HOI_DM_DeathKorps_Engineer"]/modExtensions</xpath>
+		<value>
+			<li Class="CombatExtended.LoadoutPropertiesExtension">
+				<primaryMagazineCount>
+					<min>3</min>
+					<max>5</max>
+				</primaryMagazineCount>
+				<sidearms>
+					<li>
+						<generateChance>0.9</generateChance>
+						<sidearmMoney>
+							<min>750</min>
+							<max>2000</max>
+						</sidearmMoney>
+						<weaponTags>
+							<li>GW_HOI_DM_Shovel</li>
+						</weaponTags>
+					</li>
+				</sidearms>
+			</li>
+		</value>
+	</Operation>
+
+</Patch>

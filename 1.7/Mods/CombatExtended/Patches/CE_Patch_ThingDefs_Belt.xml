@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+	<!-- GW-057 Step 02.4: Combat Extended values moved out of 1.7/Defs/ThingDefs_Misc/ThingDefs_Belt.xml
+	     (they were written inline with MayRequire). Same values; loads only with CE. -->
+
+	<!-- GW_HOI_DM_KriegBelt -->
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="GW_HOI_DM_KriegBelt"]/equippedStatOffsets</xpath>
+		<value>
+			<CarryBulk>7</CarryBulk>
+		</value>
+	</Operation>
+	<!-- GW_HOI_DM_KriegEngineerPack -->
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="GW_HOI_DM_KriegEngineerPack"]/equippedStatOffsets</xpath>
+		<value>
+			<CarryBulk>15</CarryBulk>
+		</value>
+	</Operation>
+
+</Patch>
